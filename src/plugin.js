@@ -141,8 +141,7 @@ class JinbangFocus extends Plugin {
       write: (state) => this.app.saveLocalStorage(key, state),
       done: (state) => {
         this.recentFinish = Date.now();
-        if (state.mode === "focus") this.notify(motto.finish, true);
-        else this.notify({ han: "整装待发", py: "zhěng zhuāng dài fā", en: "Ready for the next step." });
+        this.notify(timerSaying(state.mode, "complete"), state.mode === "focus");
       },
     });
     this.addCommand({

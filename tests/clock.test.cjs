@@ -78,6 +78,17 @@ assert.equal(new Set(used).size, 60);
 assert.equal(signs.length, 12);
 assert(signs.every((s) => s.lines.length === 2 && s.lines.every((v) => v.han && v.py && v.en)));
 assert.equal(signs[7].lines[0].han, "三羊开泰");
+assert.equal(timerSaying("focus", "idle").han, "一马当先");
+assert.equal(timerSaying("focus", "running").en, "Give it your full attention.");
+assert.equal(timerSaying("focus", "complete").en, "Swift success!");
+assert.equal(timerSaying("break", "running").en, "Balance work with rest.");
+assert.equal(timerSaying("break", "complete").han, "整装待发");
+assert.equal(timerSaying("break", "complete").en, "Ready to go again.");
+assert.equal(signs[6].lines[0].en, "May success come swiftly!");
+assert.equal(signs[6].lines[0].en, sayings.find((s) => s.han === "马到成功").en);
+assert.equal(sayings.find((s) => s.han === "同舟共济").en, "Pull together through hard times.");
+assert(sayings.every((s) => s.py && s.en && s.en.length < 72));
+assert.equal(new Set(signs.flatMap((sign) => sign.lines.map((s) => s.han))).size, 24);
 console.log(
   "PASS duration limits, schedule, pause, reopen, exactly-once completion, task seal, four ranks, 15-minute reward, next day, 60 distinct idioms and 24 greetings",
 );

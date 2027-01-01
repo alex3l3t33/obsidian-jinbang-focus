@@ -1,45 +1,45 @@
 "use strict";
 const signs = [{
   "name": "Rat 鼠",
-  "lines": [{ "han": "鼠年大吉", "py": "shǔ nián dà jí", "en": "Great luck in the Rat year", "z": 0 }, {
+  "lines": [{ "han": "鼠年大吉", "py": "shǔ nián dà jí", "en": "Wishing you good fortune in the Year of the Rat!", "z": 0 }, {
     "han": "金鼠送福",
     "py": "jīn shǔ sòng fú",
-    "en": "The golden rat brings blessings",
+    "en": "May the golden rat bring you good fortune!",
     "z": 0,
   }],
 }, {
   "name": "Ox 牛",
-  "lines": [{ "han": "牛气冲天", "py": "niú qì chōng tiān", "en": "Soaring success", "z": 1 }, {
+  "lines": [{ "han": "牛气冲天", "py": "niú qì chōng tiān", "en": "Here’s to a year of soaring success!", "z": 1 }, {
     "han": "牛转乾坤",
     "py": "niú zhuǎn qián kūn",
-    "en": "Turn your fortunes around",
+    "en": "May your luck take a turn for the better!",
     "z": 1,
   }],
 }, {
   "name": "Tiger 虎",
   "lines": [
-    { "han": "虎虎生威", "py": "hǔ hǔ shēng wēi", "en": "Full of vigour and presence", "z": 2 },
+    { "han": "虎虎生威", "py": "hǔ hǔ shēng wēi", "en": "May you face the year with strength and confidence!", "z": 2 },
     {
       "han": "如虎添翼",
       "py": "rú hǔ tiān yì",
-      "en": "Even stronger, like a tiger given wings",
+      "en": "May you go from strength to strength!",
       "z": 2,
     },
   ],
 }, {
   "name": "Rabbit 兔",
-  "lines": [{ "han": "前兔似锦", "py": "qián tù sì jǐn", "en": "A bright future", "z": 3 }, {
+  "lines": [{ "han": "前兔似锦", "py": "qián tù sì jǐn", "en": "Here’s to a bright future!", "z": 3 }, {
     "han": "扬眉兔气",
     "py": "yáng méi tù qì",
-    "en": "Hold your head high",
+    "en": "May you have every reason to hold your head high!",
     "z": 3,
   }],
 }, {
   "name": "Dragon 龙",
-  "lines": [{ "han": "龙马精神", "py": "lóng mǎ jīng shén", "en": "Vigorous spirit", "z": 4 }, {
+  "lines": [{ "han": "龙马精神", "py": "lóng mǎ jīng shén", "en": "Wishing you good health and boundless energy!", "z": 4 }, {
     "han": "龙腾虎跃",
     "py": "lóng téng hǔ yuè",
-    "en": "Bursting with energy",
+    "en": "Here’s to a year full of energy and excitement!",
     "z": 4,
   }],
 }, {
@@ -47,23 +47,23 @@ const signs = [{
   "lines": [{
     "han": "金蛇献瑞",
     "py": "jīn shé xiàn ruì",
-    "en": "The golden snake brings good omens",
+    "en": "May the golden snake usher in a lucky year!",
     "z": 5,
-  }, { "han": "蛇年如意", "py": "shé nián rú yì", "en": "May your wishes come true", "z": 5 }],
+  }, { "han": "蛇年如意", "py": "shé nián rú yì", "en": "May all your wishes come true in the Year of the Snake!", "z": 5 }],
 }, {
   "name": "Horse 马",
-  "lines": [{ "han": "马到成功", "py": "mǎ dào chéng gōng", "en": "Swift success", "z": 6 }, {
+  "lines": [{ "han": "马到成功", "py": "mǎ dào chéng gōng", "en": "May success come swiftly!", "z": 6 }, {
     "han": "一马当先",
     "py": "yì mǎ dāng xiān",
-    "en": "Take the lead",
+    "en": "May you lead the way!",
     "z": 6,
   }],
 }, {
   "name": "Goat 羊",
-  "lines": [{ "han": "三羊开泰", "py": "sān yáng kāi tài", "en": "A fortunate new beginning", "z": 7 }, {
+  "lines": [{ "han": "三羊开泰", "py": "sān yáng kāi tài", "en": "May the new year bring peace and prosperity!", "z": 7 }, {
     "han": "喜气洋洋",
     "py": "xǐ qì yáng yáng",
-    "en": "Full of joy",
+    "en": "May your year be filled with joy!",
     "z": 7,
   }],
 }, {
@@ -71,12 +71,12 @@ const signs = [{
   "lines": [{
     "han": "金猴献瑞",
     "py": "jīn hóu xiàn ruì",
-    "en": "The golden monkey brings good omens",
+    "en": "May the golden monkey bring you good fortune!",
     "z": 8,
   }, {
     "han": "灵猴献瑞",
     "py": "líng hóu xiàn ruì",
-    "en": "The clever monkey brings good omens",
+    "en": "May the clever monkey bring you luck!",
     "z": 8,
   }],
 }, {
@@ -84,22 +84,22 @@ const signs = [{
   "lines": [{
     "han": "金鸡报晓",
     "py": "jīn jī bào xiǎo",
-    "en": "The golden rooster announces dawn",
+    "en": "May the golden rooster herald a fresh start!",
     "z": 9,
-  }, { "han": "大吉大利", "py": "dà jí dà lì", "en": "Great luck and profit", "z": 9 }],
+  }, { "han": "大吉大利", "py": "dà jí dà lì", "en": "Wishing you good luck and prosperity!", "z": 9 }],
 }, {
   "name": "Dog 狗",
-  "lines": [{ "han": "旺旺大吉", "py": "wàng wàng dà jí", "en": "Prosperity and luck", "z": 10 }, {
+  "lines": [{ "han": "旺旺大吉", "py": "wàng wàng dà jí", "en": "May good fortune be yours all year!", "z": 10 }, {
     "han": "狗年旺旺",
     "py": "gǒu nián wàng wàng",
-    "en": "A thriving Dog year",
+    "en": "May you prosper in the Year of the Dog!",
     "z": 10,
   }],
 }, {
   "name": "Pig 猪",
   "lines": [
-    { "han": "诸事顺利", "py": "zhū shì shùn lì", "en": "May everything go smoothly", "z": 11 },
-    { "han": "金猪送福", "py": "jīn zhū sòng fú", "en": "The golden pig brings blessings", "z": 11 },
+    { "han": "诸事顺利", "py": "zhū shì shùn lì", "en": "May everything go your way!", "z": 11 },
+    { "han": "金猪送福", "py": "jīn zhū sòng fú", "en": "May the golden pig bring you good fortune!", "z": 11 },
   ],
 }];
 // Lunar New Year dates from Hong Kong Observatory conversion tables, 2025–2038.
@@ -160,11 +160,18 @@ function zodiacArt(el, n) {
   el.style.setProperty("--zy", (Math.floor(n / 4) * 50) + "%");
 }
 const motto = {
-  start: { han: "一马当先", py: "yì mǎ dāng xiān", en: "Take the lead" },
-  running: { han: "专心致志", py: "zhuān xīn zhì zhì", en: "Wholehearted concentration" },
-  rest: { han: "劳逸结合", py: "láo yì jié hé", en: "Balance work and rest" },
-  finish: { han: "马到成功", py: "mǎ dào chéng gōng", en: "Success on the horse’s arrival" },
+  start: { han: "一马当先", py: "yì mǎ dāng xiān", en: "Take the lead." },
+  running: { han: "专心致志", py: "zhuān xīn zhì zhì", en: "Give it your full attention." },
+  rest: { han: "劳逸结合", py: "láo yì jié hé", en: "Balance work with rest." },
+  finish: { han: "马到成功", py: "mǎ dào chéng gōng", en: "Swift success!" },
+  ready: { han: "整装待发", py: "zhěng zhuāng dài fā", en: "Ready to go again." },
 };
+const incenseTime = "一炷香 · yí zhù xiāng · The time it takes an incense stick to burn.";
+function timerSaying(mode, phase) {
+  if (mode === "break") return phase === "complete" ? motto.ready : motto.rest;
+  if (phase === "complete") return motto.finish;
+  return phase === "running" || phase === "paused" ? motto.running : motto.start;
+}
 const ranks = [[1, "秀才", "xiùcai", "Student"], [2, "举人", "jǔrén", "Graduate"], [
   3,
   "进士",

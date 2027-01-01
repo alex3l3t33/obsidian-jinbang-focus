@@ -411,6 +411,11 @@ body {
 .cy-progress {
   margin-top: 1cqi;
 }
+.cy-scent,
+.cy-info,
+.cy-en {
+  text-wrap: balance;
+}
 .cy-scent {
   font: 500 11.5px/1.35 var(--cy-body);
   text-align: center;

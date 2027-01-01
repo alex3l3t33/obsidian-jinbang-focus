@@ -25,12 +25,17 @@ The ranks for the first four sessions of the day are 秀才, 举人, 进士 and 
 
 | Moment | Scroll | Pinyin | English |
 | --- | --- | --- | --- |
-| Start | 一马当先 | yì mǎ dāng xiān | Take the lead |
-| Focus | 专心致志 | zhuān xīn zhì zhì | Wholehearted concentration |
-| Break | 劳逸结合 | láo yì jié hé | Balance work and rest |
-| Finish | 马到成功 | mǎ dào chéng gōng | Success on the horse’s arrival |
+| Start | 一马当先 | yì mǎ dāng xiān | Take the lead. |
+| Focus | 专心致志 | zhuān xīn zhì zhì | Give it your full attention. |
+| Break | 劳逸结合 | láo yì jié hé | Balance work with rest. |
+| Finish | 马到成功 | mǎ dào chéng gōng | Swift success! |
+| Break over | 整装待发 | zhěng zhuāng dài fā | Ready to go again. |
 
-The incense stick burns down with your chosen session. 一炷香 (yí zhù xiāng) is the time a stick of incense takes to burn.
+[马到成功](https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=-100418) means to succeed quickly and smoothly. As a wish, it reads “May success come swiftly!” When a focus session ends, the shorter “Swift success!” celebrates what you just finished.
+
+[一炷香](https://dict.concised.moe.edu.tw/dictView.jsp?ID=40166&la=0&powerMode=0) (yí zhù xiāng) is the time it takes an incense stick to burn. The illustration follows the length of your session.
+
+[鲤鱼跃龙门](https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=10847&la=0&webMd=2) (lǐ yú yuè lóng mén) describes a breakthrough after hard work. In the legend a carp clears the Dragon Gate and becomes a dragon. The courtyard celebrates your daily goal with that transformation.
 
 ## Welcome messages
 

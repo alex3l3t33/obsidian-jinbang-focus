@@ -134,7 +134,7 @@ function mountTimer(host, clock, context) {
   node(stage, "div", "cy-hem");
   node(stage, "div", "cy-roller");
   const incense = node(stage, "div", "cy-incense");
-  incense.title = "一炷香 · yí zhù xiāng · The time it takes one stick of incense to burn";
+  incense.title = incenseTime;
   node(incense, "i", "cy-stick");
   node(incense, "b", "cy-bowl");
   node(stage, "div", "cy-brass");
@@ -148,7 +148,7 @@ function mountTimer(host, clock, context) {
   const fill = node(progress, "div", "cy-fill");
   const info = node(host, "div", "cy-info");
   info.setAttribute("role", "status");
-  node(host, "div", "cy-scent", "一炷香 · yí zhù xiāng · One stick of incense");
+  node(host, "div", "cy-scent", incenseTime);
   const modes = node(host, "div", "cy-modes");
   const choose = (kind) => {
     const s = clock.state();
@@ -246,9 +246,7 @@ function mountTimer(host, clock, context) {
     const pc = phase === "complete" ? 1 : Math.max(0, Math.min(1, 1 - s.ms / s.total));
     stage.style.setProperty("--fold", (pc * 22).toFixed(3) + "%");
     stage.style.setProperty("--fuel", ((1 - pc) * 100).toFixed(3) + "%");
-    const word = phase === "complete"
-      ? motto.finish
-      : (!f ? motto.rest : phase === "running" || phase === "paused" ? motto.running : motto.start);
+    const word = timerSaying(s.mode, phase);
     drawDigits(countdown(s.ms));
     setText(
       status,

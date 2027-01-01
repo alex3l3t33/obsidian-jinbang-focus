@@ -1,45 +1,45 @@
 "use strict";
 const signs = [{
   "name": "Rat 鼠",
-  "lines": [{ "han": "鼠年大吉", "py": "shǔ nián dà jí", "en": "Great luck in the Rat year", "z": 0 }, {
+  "lines": [{ "han": "鼠年大吉", "py": "shǔ nián dà jí", "en": "Wishing you good fortune in the Year of the Rat!", "z": 0 }, {
     "han": "金鼠送福",
     "py": "jīn shǔ sòng fú",
-    "en": "The golden rat brings blessings",
+    "en": "May the golden rat bring you good fortune!",
     "z": 0,
   }],
 }, {
   "name": "Ox 牛",
-  "lines": [{ "han": "牛气冲天", "py": "niú qì chōng tiān", "en": "Soaring success", "z": 1 }, {
+  "lines": [{ "han": "牛气冲天", "py": "niú qì chōng tiān", "en": "Here’s to a year of soaring success!", "z": 1 }, {
     "han": "牛转乾坤",
     "py": "niú zhuǎn qián kūn",
-    "en": "Turn your fortunes around",
+    "en": "May your luck take a turn for the better!",
     "z": 1,
   }],
 }, {
   "name": "Tiger 虎",
   "lines": [
-    { "han": "虎虎生威", "py": "hǔ hǔ shēng wēi", "en": "Full of vigour and presence", "z": 2 },
+    { "han": "虎虎生威", "py": "hǔ hǔ shēng wēi", "en": "May you face the year with strength and confidence!", "z": 2 },
     {
       "han": "如虎添翼",
       "py": "rú hǔ tiān yì",
-      "en": "Even stronger, like a tiger given wings",
+      "en": "May you go from strength to strength!",
       "z": 2,
     },
   ],
 }, {
   "name": "Rabbit 兔",
-  "lines": [{ "han": "前兔似锦", "py": "qián tù sì jǐn", "en": "A bright future", "z": 3 }, {
+  "lines": [{ "han": "前兔似锦", "py": "qián tù sì jǐn", "en": "Here’s to a bright future!", "z": 3 }, {
     "han": "扬眉兔气",
     "py": "yáng méi tù qì",
-    "en": "Hold your head high",
+    "en": "May you have every reason to hold your head high!",
     "z": 3,
   }],
 }, {
   "name": "Dragon 龙",
-  "lines": [{ "han": "龙马精神", "py": "lóng mǎ jīng shén", "en": "Vigorous spirit", "z": 4 }, {
+  "lines": [{ "han": "龙马精神", "py": "lóng mǎ jīng shén", "en": "Wishing you good health and boundless energy!", "z": 4 }, {
     "han": "龙腾虎跃",
     "py": "lóng téng hǔ yuè",
-    "en": "Bursting with energy",
+    "en": "Here’s to a year full of energy and excitement!",
     "z": 4,
   }],
 }, {
@@ -47,23 +47,23 @@ const signs = [{
   "lines": [{
     "han": "金蛇献瑞",
     "py": "jīn shé xiàn ruì",
-    "en": "The golden snake brings good omens",
+    "en": "May the golden snake usher in a lucky year!",
     "z": 5,
-  }, { "han": "蛇年如意", "py": "shé nián rú yì", "en": "May your wishes come true", "z": 5 }],
+  }, { "han": "蛇年如意", "py": "shé nián rú yì", "en": "May all your wishes come true in the Year of the Snake!", "z": 5 }],
 }, {
   "name": "Horse 马",
-  "lines": [{ "han": "马到成功", "py": "mǎ dào chéng gōng", "en": "Swift success", "z": 6 }, {
+  "lines": [{ "han": "马到成功", "py": "mǎ dào chéng gōng", "en": "May success come swiftly!", "z": 6 }, {
     "han": "一马当先",
     "py": "yì mǎ dāng xiān",
-    "en": "Take the lead",
+    "en": "May you lead the way!",
     "z": 6,
   }],
 }, {
   "name": "Goat 羊",
-  "lines": [{ "han": "三羊开泰", "py": "sān yáng kāi tài", "en": "A fortunate new beginning", "z": 7 }, {
+  "lines": [{ "han": "三羊开泰", "py": "sān yáng kāi tài", "en": "May the new year bring peace and prosperity!", "z": 7 }, {
     "han": "喜气洋洋",
     "py": "xǐ qì yáng yáng",
-    "en": "Full of joy",
+    "en": "May your year be filled with joy!",
     "z": 7,
   }],
 }, {
@@ -71,12 +71,12 @@ const signs = [{
   "lines": [{
     "han": "金猴献瑞",
     "py": "jīn hóu xiàn ruì",
-    "en": "The golden monkey brings good omens",
+    "en": "May the golden monkey bring you good fortune!",
     "z": 8,
   }, {
     "han": "灵猴献瑞",
     "py": "líng hóu xiàn ruì",
-    "en": "The clever monkey brings good omens",
+    "en": "May the clever monkey bring you luck!",
     "z": 8,
   }],
 }, {
@@ -84,22 +84,22 @@ const signs = [{
   "lines": [{
     "han": "金鸡报晓",
     "py": "jīn jī bào xiǎo",
-    "en": "The golden rooster announces dawn",
+    "en": "May the golden rooster herald a fresh start!",
     "z": 9,
-  }, { "han": "大吉大利", "py": "dà jí dà lì", "en": "Great luck and profit", "z": 9 }],
+  }, { "han": "大吉大利", "py": "dà jí dà lì", "en": "Wishing you good luck and prosperity!", "z": 9 }],
 }, {
   "name": "Dog 狗",
-  "lines": [{ "han": "旺旺大吉", "py": "wàng wàng dà jí", "en": "Prosperity and luck", "z": 10 }, {
+  "lines": [{ "han": "旺旺大吉", "py": "wàng wàng dà jí", "en": "May good fortune be yours all year!", "z": 10 }, {
     "han": "狗年旺旺",
     "py": "gǒu nián wàng wàng",
-    "en": "A thriving Dog year",
+    "en": "May you prosper in the Year of the Dog!",
     "z": 10,
   }],
 }, {
   "name": "Pig 猪",
   "lines": [
-    { "han": "诸事顺利", "py": "zhū shì shùn lì", "en": "May everything go smoothly", "z": 11 },
-    { "han": "金猪送福", "py": "jīn zhū sòng fú", "en": "The golden pig brings blessings", "z": 11 },
+    { "han": "诸事顺利", "py": "zhū shì shùn lì", "en": "May everything go your way!", "z": 11 },
+    { "han": "金猪送福", "py": "jīn zhū sòng fú", "en": "May the golden pig bring you good fortune!", "z": 11 },
   ],
 }];
 // Lunar New Year dates from Hong Kong Observatory conversion tables, 2025–2038.
@@ -160,11 +160,18 @@ function zodiacArt(el, n) {
   el.style.setProperty("--zy", (Math.floor(n / 4) * 50) + "%");
 }
 const motto = {
-  start: { han: "一马当先", py: "yì mǎ dāng xiān", en: "Take the lead" },
-  running: { han: "专心致志", py: "zhuān xīn zhì zhì", en: "Wholehearted concentration" },
-  rest: { han: "劳逸结合", py: "láo yì jié hé", en: "Balance work and rest" },
-  finish: { han: "马到成功", py: "mǎ dào chéng gōng", en: "Success on the horse’s arrival" },
+  start: { han: "一马当先", py: "yì mǎ dāng xiān", en: "Take the lead." },
+  running: { han: "专心致志", py: "zhuān xīn zhì zhì", en: "Give it your full attention." },
+  rest: { han: "劳逸结合", py: "láo yì jié hé", en: "Balance work with rest." },
+  finish: { han: "马到成功", py: "mǎ dào chéng gōng", en: "Swift success!" },
+  ready: { han: "整装待发", py: "zhěng zhuāng dài fā", en: "Ready to go again." },
 };
+const incenseTime = "一炷香 · yí zhù xiāng · The time it takes an incense stick to burn.";
+function timerSaying(mode, phase) {
+  if (mode === "break") return phase === "complete" ? motto.ready : motto.rest;
+  if (phase === "complete") return motto.finish;
+  return phase === "running" || phase === "paused" ? motto.running : motto.start;
+}
 const ranks = [[1, "秀才", "xiùcai", "Student"], [2, "举人", "jǔrén", "Graduate"], [
   3,
   "进士",
@@ -329,156 +336,156 @@ const groups = [
   { "title": "Achievement", "zh": "收获" },
 ];
 const sayings = [
-  { "han": "马到成功", "py": "mǎ dào chéng gōng", "en": "Success is coming.", "g": 0 },
-  { "han": "旗开得胜", "py": "qí kāi dé shèng", "en": "Win the very first round.", "g": 0 },
-  { "han": "一鸣惊人", "py": "yī míng jīng rén", "en": "Amaze everyone with your debut.", "g": 0 },
+  { "han": "马到成功", "py": "mǎ dào chéng gōng", "en": "May success come swiftly!", "g": 0 },
+  { "han": "旗开得胜", "py": "qí kāi dé shèng", "en": "Get off to a winning start.", "g": 0 },
+  { "han": "一鸣惊人", "py": "yì míng jīng rén", "en": "A single brilliant feat can make your name.", "g": 0 },
   { "han": "一马当先", "py": "yì mǎ dāng xiān", "en": "Take the lead.", "g": 0 },
-  { "han": "一帆风顺", "py": "yī fān fēng shùn", "en": "May you have smooth sailing.", "g": 0 },
-  { "han": "势如破竹", "py": "shì rú pò zhú", "en": "Move forward with unstoppable momentum.", "g": 0 },
+  { "han": "一帆风顺", "py": "yì fān fēng shùn", "en": "May everything go smoothly.", "g": 0 },
+  { "han": "势如破竹", "py": "shì rú pò zhú", "en": "You’re on an unstoppable winning streak.", "g": 0 },
   {
     "han": "水滴石穿",
     "py": "shuǐ dī shí chuān",
-    "en": "Drop by drop, water wears through stone.",
+    "en": "Persistence overcomes even the toughest obstacles.",
     "g": 1,
   },
   { "han": "日积月累", "py": "rì jī yuè lěi", "en": "Small efforts add up over time.", "g": 1 },
-  { "han": "积少成多", "py": "jī shǎo chéng duō", "en": "A little at a time becomes a lot.", "g": 1 },
-  { "han": "聚沙成塔", "py": "jù shā chéng tǎ", "en": "Grain by grain, sand makes a tower.", "g": 1 },
-  { "han": "循序渐进", "py": "xún xù jiàn jìn", "en": "Move forward one step at a time.", "g": 1 },
-  { "han": "熟能生巧", "py": "shú néng shēng qiǎo", "en": "Practice turns effort into skill.", "g": 1 },
+  { "han": "积少成多", "py": "jī shǎo chéng duō", "en": "Every little bit adds up.", "g": 1 },
+  { "han": "聚沙成塔", "py": "jù shā chéng tǎ", "en": "Small contributions can add up to something great.", "g": 1 },
+  { "han": "循序渐进", "py": "xún xù jiàn jìn", "en": "Build your skills one step at a time.", "g": 1 },
+  { "han": "熟能生巧", "py": "shú néng shēng qiǎo", "en": "Practice makes perfect.", "g": 1 },
   { "han": "持之以恒", "py": "chí zhī yǐ héng", "en": "Keep at it, day after day.", "g": 2 },
-  { "han": "锲而不舍", "py": "qiè ér bù shě", "en": "Keep carving. Don’t give up.", "g": 2 },
-  { "han": "坚持不懈", "py": "jiān chí bù xiè", "en": "Keep going without letting up.", "g": 2 },
+  { "han": "锲而不舍", "py": "qiè ér bù shě", "en": "Stick with it, even when it gets hard.", "g": 2 },
+  { "han": "坚持不懈", "py": "jiān chí bú xiè", "en": "Keep going without letting up.", "g": 2 },
   {
     "han": "磨杵成针",
     "py": "mó chǔ chéng zhēn",
-    "en": "Patience can grind an iron rod into a needle.",
+    "en": "With persistence, even the hardest task is possible.",
     "g": 2,
   },
   {
     "han": "绳锯木断",
     "py": "shéng jù mù duàn",
-    "en": "With time, even a rope can saw through wood.",
+    "en": "Small, steady efforts can break through barriers.",
     "g": 2,
   },
-  { "han": "坚韧不拔", "py": "jiān rèn bù bá", "en": "Stand firm through hardship.", "g": 2 },
-  { "han": "专心致志", "py": "zhuān xīn zhì zhì", "en": "Wholehearted concentration.", "g": 3 },
-  { "han": "全神贯注", "py": "quán shén guàn zhù", "en": "Bring your whole mind to the task.", "g": 3 },
-  { "han": "聚精会神", "py": "jù jīng huì shén", "en": "Gather your thoughts and focus.", "g": 3 },
-  { "han": "一心一意", "py": "yī xīn yī yì", "en": "Put your whole heart into it.", "g": 3 },
-  { "han": "心无旁骛", "py": "xīn wú páng wù", "en": "Let distractions fall away.", "g": 3 },
+  { "han": "坚韧不拔", "py": "jiān rèn bù bá", "en": "Stand firm in the face of hardship.", "g": 2 },
+  { "han": "专心致志", "py": "zhuān xīn zhì zhì", "en": "Give it your full attention.", "g": 3 },
+  { "han": "全神贯注", "py": "quán shén guàn zhù", "en": "Focus completely on the task at hand.", "g": 3 },
+  { "han": "聚精会神", "py": "jù jīng huì shén", "en": "Concentrate on what you’re doing.", "g": 3 },
+  { "han": "一心一意", "py": "yì xīn yí yì", "en": "Put your whole heart into it.", "g": 3 },
+  { "han": "心无旁骛", "py": "xīn wú páng wù", "en": "Let nothing distract you.", "g": 3 },
   { "han": "精益求精", "py": "jīng yì qiú jīng", "en": "Make good work even better.", "g": 3 },
-  { "han": "温故知新", "py": "wēn gù zhī xīn", "en": "Find new insight in what you revisit.", "g": 4 },
-  { "han": "学以致用", "py": "xué yǐ zhì yòng", "en": "Put what you learn to use.", "g": 4 },
+  { "han": "温故知新", "py": "wēn gù zhī xīn", "en": "Revisit what you know to gain fresh insight.", "g": 4 },
+  { "han": "学以致用", "py": "xué yǐ zhì yòng", "en": "Put what you learn into practice.", "g": 4 },
   {
     "han": "勤能补拙",
     "py": "qín néng bǔ zhuō",
-    "en": "Diligence can make up for a lack of talent.",
+    "en": "Hard work can make up for a lack of natural ability.",
     "g": 4,
   },
   {
     "han": "举一反三",
-    "py": "jǔ yī fǎn sān",
-    "en": "Learn from one example and apply it to others.",
+    "py": "jǔ yì fǎn sān",
+    "en": "Apply what you learn in one situation to others.",
     "g": 4,
   },
   { "han": "名列前茅", "py": "míng liè qián máo", "en": "Rank among the best.", "g": 4 },
   {
     "han": "金榜题名",
     "py": "jīn bǎng tí míng",
-    "en": "May your name be on the list of those who pass.",
+    "en": "May you pass your exams with flying colors!",
     "g": 4,
   },
   { "han": "志存高远", "py": "zhì cún gāo yuǎn", "en": "Set your sights high.", "g": 5 },
-  { "han": "大展宏图", "py": "dà zhǎn hóng tú", "en": "Put your bold plans into action.", "g": 5 },
+  { "han": "大展宏图", "py": "dà zhǎn hóng tú", "en": "Put your boldest plans into action.", "g": 5 },
   {
     "han": "乘风破浪",
     "py": "chéng fēng pò làng",
-    "en": "Ride the wind and break through the waves.",
+    "en": "Press ahead, whatever stands in your way.",
     "g": 5,
   },
-  { "han": "鹏程万里", "py": "péng chéng wàn lǐ", "en": "May your future be vast and bright.", "g": 5 },
+  { "han": "鹏程万里", "py": "péng chéng wàn lǐ", "en": "You have a great future ahead of you.", "g": 5 },
   { "han": "大有作为", "py": "dà yǒu zuò wéi", "en": "You can accomplish great things.", "g": 5 },
   {
     "han": "前程似锦",
     "py": "qián chéng sì jǐn",
-    "en": "May your future be as bright as brocade.",
+    "en": "A bright future awaits you.",
     "g": 5,
   },
   {
     "han": "百折不挠",
     "py": "bǎi zhé bù náo",
-    "en": "A hundred setbacks need not break your resolve.",
+    "en": "However often you stumble, keep going.",
     "g": 6,
   },
-  { "han": "东山再起", "py": "dōng shān zài qǐ", "en": "Rise again after a setback.", "g": 6 },
-  { "han": "柳暗花明", "py": "liǔ àn huā míng", "en": "A new path opens when hope seems lost.", "g": 6 },
-  { "han": "苦尽甘来", "py": "kǔ jìn gān lái", "en": "Sweet days follow hardship.", "g": 6 },
+  { "han": "东山再起", "py": "dōng shān zài qǐ", "en": "Make a comeback after a setback.", "g": 6 },
+  { "han": "柳暗花明", "py": "liǔ àn huā míng", "en": "Just when all seems lost, a way forward appears.", "g": 6 },
+  { "han": "苦尽甘来", "py": "kǔ jìn gān lái", "en": "Hard times give way to better days.", "g": 6 },
   { "han": "转败为胜", "py": "zhuǎn bài wéi shèng", "en": "Turn defeat into victory.", "g": 6 },
-  { "han": "迎难而上", "py": "yíng nán ér shàng", "en": "Meet the challenge head-on.", "g": 6 },
-  { "han": "同心协力", "py": "tóng xīn xié lì", "en": "Join forces for a shared goal.", "g": 7 },
+  { "han": "迎难而上", "py": "yíng nán ér shàng", "en": "Face the challenge head-on.", "g": 6 },
+  { "han": "同心协力", "py": "tóng xīn xié lì", "en": "Work together toward a common goal.", "g": 7 },
   {
     "han": "众志成城",
     "py": "zhòng zhì chéng chéng",
-    "en": "United resolve is as strong as a city wall.",
+    "en": "There’s strength in unity.",
     "g": 7,
   },
   {
     "han": "集思广益",
     "py": "jí sī guǎng yì",
-    "en": "Bring ideas together for a better answer.",
+    "en": "Draw on everyone’s ideas to find a better solution.",
     "g": 7,
   },
-  { "han": "群策群力", "py": "qún cè qún lì", "en": "Plan together and work together.", "g": 7 },
+  { "han": "群策群力", "py": "qún cè qún lì", "en": "Put your heads together and share the work.", "g": 7 },
   {
     "han": "同舟共济",
     "py": "tóng zhōu gòng jì",
-    "en": "In the same boat, help each other across.",
+    "en": "Pull together through hard times.",
     "g": 7,
   },
   {
     "han": "相辅相成",
     "py": "xiāng fǔ xiāng chéng",
-    "en": "Each side brings out the best in the other.",
+    "en": "Each brings out the best in the other.",
     "g": 7,
   },
   {
     "han": "步步高升",
     "py": "bù bù gāo shēng",
-    "en": "May you rise with each step in your career.",
+    "en": "May you keep rising through the ranks.",
     "g": 8,
   },
   {
     "han": "蒸蒸日上",
     "py": "zhēng zhēng rì shàng",
-    "en": "Grow more prosperous with each day.",
+    "en": "Go from strength to strength.",
     "g": 8,
   },
   { "han": "欣欣向荣", "py": "xīn xīn xiàng róng", "en": "Grow and flourish.", "g": 8 },
-  { "han": "如鱼得水", "py": "rú yú dé shuǐ", "en": "Thrive where you feel at home.", "g": 8 },
-  { "han": "日新月异", "py": "rì xīn yuè yì", "en": "See fresh changes every day.", "g": 8 },
-  { "han": "如虎添翼", "py": "rú hǔ tiān yì", "en": "Gain strength like a tiger given wings.", "g": 8 },
+  { "han": "如鱼得水", "py": "rú yú dé shuǐ", "en": "You’re in your element.", "g": 8 },
+  { "han": "日新月异", "py": "rì xīn yuè yì", "en": "Make rapid progress day by day.", "g": 8 },
+  { "han": "如虎添翼", "py": "rú hǔ tiān yì", "en": "The right support makes you even stronger.", "g": 8 },
   {
     "han": "事半功倍",
     "py": "shì bàn gōng bèi",
-    "en": "Achieve twice as much with half the effort.",
+    "en": "Get twice the results with half the effort.",
     "g": 9,
   },
   {
     "han": "水到渠成",
     "py": "shuǐ dào qú chéng",
-    "en": "When conditions are right, success follows.",
+    "en": "When the conditions are right, success follows naturally.",
     "g": 9,
   },
-  { "han": "瓜熟蒂落", "py": "guā shú dì luò", "en": "Fruit falls naturally when it ripens.", "g": 9 },
+  { "han": "瓜熟蒂落", "py": "guā shú dì luò", "en": "Things fall into place when the time is right.", "g": 9 },
   {
     "han": "功成名就",
     "py": "gōng chéng míng jiù",
-    "en": "Earn recognition for what you achieve.",
+    "en": "Earn recognition for your achievements.",
     "g": 9,
   },
-  { "han": "大功告成", "py": "dà gōng gào chéng", "en": "A great undertaking is complete.", "g": 9 },
-  { "han": "满载而归", "py": "mǎn zài ér guī", "en": "Return with a rich harvest.", "g": 9 },
+  { "han": "大功告成", "py": "dà gōng gào chéng", "en": "You did it! The job is done.", "g": 9 },
+  { "han": "满载而归", "py": "mǎn zài ér guī", "en": "Come back with plenty to show for your efforts.", "g": 9 },
 ];
 const initialOrder = [0, 6, 7, 12, 18];
 const allowedGroup = (x) => /^\d+$/.test(String(x)) && Number(x) < groups.length;
@@ -911,7 +918,7 @@ function mountTimer(host, clock, context) {
   node(stage, "div", "cy-hem");
   node(stage, "div", "cy-roller");
   const incense = node(stage, "div", "cy-incense");
-  incense.title = "一炷香 · yí zhù xiāng · The time it takes one stick of incense to burn";
+  incense.title = incenseTime;
   node(incense, "i", "cy-stick");
   node(incense, "b", "cy-bowl");
   node(stage, "div", "cy-brass");
@@ -925,7 +932,7 @@ function mountTimer(host, clock, context) {
   const fill = node(progress, "div", "cy-fill");
   const info = node(host, "div", "cy-info");
   info.setAttribute("role", "status");
-  node(host, "div", "cy-scent", "一炷香 · yí zhù xiāng · One stick of incense");
+  node(host, "div", "cy-scent", incenseTime);
   const modes = node(host, "div", "cy-modes");
   const choose = (kind) => {
     const s = clock.state();
@@ -1023,9 +1030,7 @@ function mountTimer(host, clock, context) {
     const pc = phase === "complete" ? 1 : Math.max(0, Math.min(1, 1 - s.ms / s.total));
     stage.style.setProperty("--fold", (pc * 22).toFixed(3) + "%");
     stage.style.setProperty("--fuel", ((1 - pc) * 100).toFixed(3) + "%");
-    const word = phase === "complete"
-      ? motto.finish
-      : (!f ? motto.rest : phase === "running" || phase === "paused" ? motto.running : motto.start);
+    const word = timerSaying(s.mode, phase);
     drawDigits(countdown(s.ms));
     setText(
       status,
@@ -1116,7 +1121,7 @@ function makeCourtyard(box, clock) {
   const row2 = node(box, "div", "cy-rowinfo");
   const heading = node(row2, "span", "cy-zhtitle", "鲤鱼跃龙门");
   heading.lang = "zh-Hans";
-  heading.title = "lǐ yú yuè lóng mén · The carp leaps through the Dragon Gate";
+  heading.title = "lǐ yú yuè lóng mén · A breakthrough after hard work";
   const goalLabel = node(row2, "label", "cy-goal", "Daily goal ");
   const goal = node(goalLabel, "select", "");
   for (let i = 1; i <= 12; i++) node(goal, "option", "", i).value = String(i);
@@ -1125,10 +1130,10 @@ function makeCourtyard(box, clock) {
   const tier = node(box, "p", "cy-rankhint");
   const bambooRow = node(box, "div", "cy-rowinfo cy-bmrow");
   const bambooLabel = node(bambooRow, "div", "cy-zhtitle", "节节高升");
-  bambooLabel.title = "jié jié gāo shēng · Rising step by step";
+  bambooLabel.title = "jié jié gāo shēng · Keep reaching new heights.";
   bambooLabel.lang = "zh-Hans";
   const shoot = node(bambooRow, "div", "cy-bamboo");
-  node(box, "div", "cy-caption", "jié jié gāo shēng · Rising step by step");
+  node(box, "div", "cy-caption", "jié jié gāo shēng · Keep reaching new heights.");
   const bambooCount = node(bambooRow, "span", "cy-count");
   const reward = button(box, "cy-reward", "Long break · 15 minutes", () => clock.longBreak());
   const form = node(box, "form", "cy-entry");
@@ -1172,8 +1177,8 @@ function makeCourtyard(box, clock) {
       lights.setAttribute("aria-label", s.count + (s.count === 1 ? " lantern lit" : " lanterns lit"));
       stage.textContent = "lǐ yú yuè lóng mén · " +
         (s.count >= s.goal
-          ? "The carp has become a dragon!"
-          : "The carp leaps through the Dragon Gate.");
+          ? "Your hard work paid off!"
+          : "Keep striving for a breakthrough.");
       bamboo(shoot, s.count);
       bambooCount.textContent = String(s.count);
       reward.hidden = s.credits < 1;
@@ -1292,7 +1297,7 @@ function makeList(container, clock, sample = false) {
     last = key;
     toggle.textContent = demo ? "My list" : "See example";
     legend.textContent = (demo ? "Sample sessions" : "Today’s sessions") +
-      " · 步步高升 · Rise step by step";
+      " · 步步高升 · Rise through the ranks";
     const map = new Map();
     for (const entry of s.ledger) {
       if (dayKey(entry.t) !== dayKey(Date.now())) continue;
@@ -1464,8 +1469,7 @@ class JinbangFocus extends Plugin {
       write: (state) => this.app.saveLocalStorage(key, state),
       done: (state) => {
         this.recentFinish = Date.now();
-        if (state.mode === "focus") this.notify(motto.finish, true);
-        else this.notify({ han: "整装待发", py: "zhěng zhuāng dài fā", en: "Ready for the next step." });
+        this.notify(timerSaying(state.mode, "complete"), state.mode === "focus");
       },
     });
     this.addCommand({

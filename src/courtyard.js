@@ -23,7 +23,7 @@ function makeCourtyard(box, clock) {
   const row2 = node(box, "div", "cy-rowinfo");
   const heading = node(row2, "span", "cy-zhtitle", "鲤鱼跃龙门");
   heading.lang = "zh-Hans";
-  heading.title = "lǐ yú yuè lóng mén · The carp leaps through the Dragon Gate";
+  heading.title = "lǐ yú yuè lóng mén · A breakthrough after hard work";
   const goalLabel = node(row2, "label", "cy-goal", "Daily goal ");
   const goal = node(goalLabel, "select", "");
   for (let i = 1; i <= 12; i++) node(goal, "option", "", i).value = String(i);
@@ -32,10 +32,10 @@ function makeCourtyard(box, clock) {
   const tier = node(box, "p", "cy-rankhint");
   const bambooRow = node(box, "div", "cy-rowinfo cy-bmrow");
   const bambooLabel = node(bambooRow, "div", "cy-zhtitle", "节节高升");
-  bambooLabel.title = "jié jié gāo shēng · Rising step by step";
+  bambooLabel.title = "jié jié gāo shēng · Keep reaching new heights.";
   bambooLabel.lang = "zh-Hans";
   const shoot = node(bambooRow, "div", "cy-bamboo");
-  node(box, "div", "cy-caption", "jié jié gāo shēng · Rising step by step");
+  node(box, "div", "cy-caption", "jié jié gāo shēng · Keep reaching new heights.");
   const bambooCount = node(bambooRow, "span", "cy-count");
   const reward = button(box, "cy-reward", "Long break · 15 minutes", () => clock.longBreak());
   const form = node(box, "form", "cy-entry");
@@ -79,8 +79,8 @@ function makeCourtyard(box, clock) {
       lights.setAttribute("aria-label", s.count + (s.count === 1 ? " lantern lit" : " lanterns lit"));
       stage.textContent = "lǐ yú yuè lóng mén · " +
         (s.count >= s.goal
-          ? "The carp has become a dragon!"
-          : "The carp leaps through the Dragon Gate.");
+          ? "Your hard work paid off!"
+          : "Keep striving for a breakthrough.");
       bamboo(shoot, s.count);
       bambooCount.textContent = String(s.count);
       reward.hidden = s.credits < 1;

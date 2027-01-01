@@ -193,6 +193,8 @@ new Function(
   assert.equal(p.timerModal.title, "金榜 · Jinbang Focus");
   const text = (n) => [n.textContent, ...n.children.flatMap((x) => text(x))].filter(Boolean).join(" ");
   let content = text(p.timerModal.contentEl);
+  assert(content.includes("The time it takes an incense stick to burn."));
+  assert(content.includes("Take the lead."));
   assert(
     content.includes("25:00") && content.includes("一马当先") && content.includes("Courtyard") &&
       content.includes("Golden list") && content.includes("Zodiac greetings") &&
@@ -202,7 +204,7 @@ new Function(
   assert.equal(p.timerModal, null);
   interval = clk;
   Object.assign(events, evs);
-  assert.match(log[0], /马到成功/);
+  assert.match(log[0], /马到成功.*May success come swiftly!/);
   assert.equal(commands.length, 3);
   focused = false;
   events.blur();
@@ -226,19 +228,25 @@ new Function(
   ms += 60000;
   interval();
   assert.equal(sound, 6);
-  assert.match(log.at(-1), /马到成功/);
+  assert.match(log.at(-1), /马到成功.*Swift success!/);
   assert.equal(p.clock.state().count, 1);
   p.clock.sound();
   p.clock.start();
   ms += 60000;
   interval();
   assert.equal(sound, 6);
+  p.clock.configure("break", 1);
+  p.clock.start();
+  ms += 60000;
+  interval();
+  assert.match(log.at(-1), /整装待发.*Ready to go again/);
+  assert.equal(p.clock.state().count, 2);
   p.settings.custom = "One step.";
   p.greet();
   assert.equal(log.at(-1), "One step.");
   p.onunload();
   p.greet();
-  assert.equal(log.length, 6);
+  assert.equal(log.length, 7);
   console.log(
     "PASS isolated plugin lifecycle with mocked APIs, 5 min away, seasonal message, daily effort, focus reward, chime on/off, custom greeting and unload",
     log,

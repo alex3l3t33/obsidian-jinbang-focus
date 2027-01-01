@@ -47,7 +47,7 @@ function makeList(container, clock, sample = false) {
     last = key;
     toggle.textContent = demo ? "My list" : "See example";
     legend.textContent = (demo ? "Sample sessions" : "Today’s sessions") +
-      " · 步步高升 · Rise step by step";
+      " · 步步高升 · Rise through the ranks";
     const map = new Map();
     for (const entry of s.ledger) {
       if (dayKey(entry.t) !== dayKey(Date.now())) continue;
