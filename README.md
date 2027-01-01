@@ -2,6 +2,8 @@
 
 Set a focus timer on a hanging scroll. As you work, the scroll rolls up and the incense burns down. When the gong sounds, a lantern lights in the courtyard.
 
+> For a fully immersive Jinbang experience, please download and install the [**Jinbang theme**](https://community.obsidian.md/themes/jinbang). It brings the timer’s warm paper and dark ink palettes to your notes.
+
 ![Jinbang Focus during a session in Daybreak](./screenshots/daybreak.png)
 
 ## Your first session
