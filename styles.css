@@ -22,8 +22,9 @@ body {
 .cy-toast * {
   box-sizing: border-box;
 }
-.cy-timer [hidden] {
-  display: none!important;
+.cy-timer .cy-label[hidden],
+.cy-timer .cy-stamp[hidden] {
+  display: none;
 }
 .cy-timer {
   width: 100%;
@@ -89,13 +90,13 @@ body {
   width: 1px;
   height: 1px;
   overflow: hidden;
-  clip-path: inset(50%);
+  opacity: 0;
   white-space: nowrap;
 }
 .cy-focus {
   font: 600 4.3cqi/1.4 var(--cy-song);
   letter-spacing: .24em;
-  text-indent: .24em;
+  padding-inline-start: .24em;
   color: #694426;
 }
 .cy-progress {
@@ -370,13 +371,22 @@ body {
   pointer-events: none;
 }
 .cy-elder {
-  clip-path: polygon(0 0,100% 0,100% 100%,92% 100%,92% 13%,31% 13%,31% 100%,0 100%);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpolygon points='0 0,100 0,100 100,92 100,92 13,31 13,31 100,0 100' fill='white'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+}
+/* The silk spans 31% to 92% of the image. Mask positions are relative
+   to the 39% left over, so the horizontal offset is 31/39 of that space. */
+.cy-silk,
+.cy-hem {
+  mask: linear-gradient(transparent var(--cy-scroll-top), black var(--cy-scroll-top) var(--cy-scroll-bottom), transparent var(--cy-scroll-bottom))
+    calc(3100% / 39) top / 61% 100% no-repeat;
 }
 .cy-silk {
-  clip-path: inset(13% 8% calc(19% + var(--fold)) 31%);
+  --cy-scroll-top: 13%;
+  --cy-scroll-bottom: calc(81% - var(--fold));
 }
 .cy-hem {
-  clip-path: inset(78% 8% 6% 31%);
+  --cy-scroll-top: 78%;
+  --cy-scroll-bottom: 94%;
   transform: translateY(calc(-1 * var(--fold)));
 }
 .cy-roller {
@@ -638,7 +648,7 @@ body {
   width: 100%;
   height: 22%;
   background: repeating-linear-gradient(90deg,#552a24 0 3%,#854239 3% 3.8%);
-  clip-path: polygon(0 0,100% 0,100% 18%,92% 61%,81% 85%,19% 85%,8% 61%,0 18%);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpolygon points='0 0,100 0,100 18,92 61,81 85,19 85,8 61,0 18' fill='white'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
 }
 .cy-water {
   position: absolute;
@@ -648,7 +658,7 @@ body {
   height: 41%;
   background: repeating-linear-gradient(175deg,transparent 0px 12px,#f9f0c767 13px 14px,transparent 16px
     21px),linear-gradient(#84aba1,#396960);
-  clip-path: polygon(0 16%,40% 14%,70% 0,100% 6%,100% 100%,0 100%);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpolygon points='0 16,40 14,70 0,100 6,100 100,0 100' fill='white'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
 }
 .cy-lights {
   position: absolute;
@@ -728,8 +738,7 @@ body {
   width: 196%;
   height: 27px;
   background: linear-gradient(#233d39 55%,#5f7761 77%,#d1a153 78%);
-  clip-path: polygon(0 15%,20% 44%,35% 31%,50% 0,65% 31%,80% 44%,100% 15%,91% 87%,84% 100%,16% 100%,9%
-    87%);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpolygon points='0 15,20 44,35 31,50 0,65 31,80 44,100 15,91 87,84 100,16 100,9 87' fill='white'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
 }
 .cy-gate span {
   position: relative;
@@ -759,7 +768,7 @@ body {
   width: 18px;
   top: -3px;
   background: #f76a30;
-  clip-path: polygon(0 0,100% 41%,100% 60%,0 100%,27% 51%);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpolygon points='0 0,100 41,100 60,0 100,27 51' fill='white'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
   transform-origin: right center;
   animation: cyTail .65s infinite alternate;
 }
@@ -840,8 +849,8 @@ body {
   font-weight: 600;
   margin: 8px auto;
 }
-.cy-yard button[hidden] {
-  display: none!important;
+.cy-yard button.cy-reward[hidden] {
+  display: none;
 }
 .cy-entry {
   margin-top: 15px;
@@ -959,13 +968,18 @@ body {
   filter: invert(1) grayscale(1) sepia(.35);
 }
 @media (prefers-reduced-motion:reduce) {
-  .cy-timer *,
-  .cy-timer *:before,
-  .cy-yard *,
-  .cy-yard *:before,
+  .cy-burning .cy-stick::after,
+  .cy-end .cy-mallet,
+  .cy-end .cy-brass,
+  .cy-lamp.on,
+  .cy-river .cy-fish,
+  .cy-river .cy-fish::before,
+  .cy-river .cy-dragon,
+  .cy-task .cy-stamp,
+  .cy-end + .cy-stamp,
   .cy-seal.done {
-    animation: none!important;
-    transition: none!important;
+    animation: none;
+    transition: none;
   }
 }
 
@@ -1335,20 +1349,10 @@ body {
   pointer-events: none;
   background: var(--elder-art) center center/100% 100% no-repeat;
   filter: brightness(.85) saturate(.82);
-  clip-path: polygon(15.67% 7.83%,17.11% 7.33%,18.33% 7.67%,19% 9.17%,19.33% 10.33%,20.11% 11.67%,20.33%
-    13.67%,20.67% 15%,20.22% 18.33%,20.56% 22.5%,21.56% 24.17%,24% 26.67%,24.78% 26.17%,26.11%
-    26.83%,26.44% 29.5%,27.22% 31.33%,28.11% 33.67%,28.22% 38.17%,27.78% 39.83%,26.22% 42.33%,25.33%
-    42.33%,25.33% 44%,25.89% 45%,25.78% 47.17%,25.33% 48.5%,25.11% 66.33%,25.67% 72%,26.33% 82.17%,24%
-    83%,24% 84.17%,22.33% 84%,21.44% 89.17%,21.67% 92%,22.78% 93.33%,23.89% 94.33%,23.89% 95.83%,18.33%
-    95.67%,18.33% 90.17%,17.67% 86.33%,16% 86.33%,15.22% 90%,14.78% 94%,15.44% 97.33%,14.67%
-    98.33%,12.11% 98.33%,11.56% 97.5%,12.11% 91.67%,11.78% 85.5%,9.78% 84.33%,8.44% 83.67%,8.22%
-    81.5%,6.22% 80.17%,6.11% 79.17%,7.56% 74.5%,9.11% 67.67%,11.33% 59%,12.56% 50.5%,13.56% 46.17%,12%
-    43.33%,11.11% 38.5%,11.33% 31%,11.11% 29.17%,11.78% 25.67%,14.89% 22.5%,15.78% 19.5%,14.67%
-    15.67%,14.44% 12.83%,14.56% 9.33%);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpolygon points='15.67 7.83,17.11 7.33,18.33 7.67,19 9.17,19.33 10.33,20.11 11.67,20.33 13.67,20.67 15,20.22 18.33,20.56 22.5,21.56 24.17,24 26.67,24.78 26.17,26.11 26.83,26.44 29.5,27.22 31.33,28.11 33.67,28.22 38.17,27.78 39.83,26.22 42.33,25.33 42.33,25.33 44,25.89 45,25.78 47.17,25.33 48.5,25.11 66.33,25.67 72,26.33 82.17,24 83,24 84.17,22.33 84,21.44 89.17,21.67 92,22.78 93.33,23.89 94.33,23.89 95.83,18.33 95.67,18.33 90.17,17.67 86.33,16 86.33,15.22 90,14.78 94,15.44 97.33,14.67 98.33,12.11 98.33,11.56 97.5,12.11 91.67,11.78 85.5,9.78 84.33,8.44 83.67,8.22 81.5,6.22 80.17,6.11 79.17,7.56 74.5,9.11 67.67,11.33 59,12.56 50.5,13.56 46.17,12 43.33,11.11 38.5,11.33 31,11.11 29.17,11.78 25.67,14.89 22.5,15.78 19.5,14.67 15.67,14.44 12.83,14.56 9.33' fill='white'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
 }
 .theme-dark .cy-timer .cy-elder {
-  clip-path: polygon(23% 0,100% 0,100% 100%,92% 100%,92% 13%,31% 13%,31% 100%,23% 100%,23% 83%,27%
-    82%,25.5% 66%,25.5% 48%,26% 43%,28.55% 40%,28.5% 33%,26% 25%,23% 25%);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpolygon points='23 0,100 0,100 100,92 100,92 13,31 13,31 100,23 100,23 83,27 82,25.5 66,25.5 48,26 43,28.55 40,28.5 33,26 26.6,23 26.6' fill='white'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
 }
 .theme-dark .cy-timer .cy-image::after {
   content: "";
