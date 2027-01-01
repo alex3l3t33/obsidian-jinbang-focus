@@ -1,0 +1,11 @@
+{
+  "name": "Jinbang Focus",
+  "version": "1.0.0",
+  "minAppVersion": "1.10.6",
+  "author": "Alex Charbit",
+  "authorUrl": "https://github.com/alex3l3t33",
+  "fundingUrl": "https://ko-fi.com/alexandre42682",
+  "id": "jinbang-focus",
+  "description": "Time focus sessions, celebrate completed tasks and learn Chinese idioms with pinyin and English.",
+  "isDesktopOnly": false
+}
